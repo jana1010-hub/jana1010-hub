@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Jana Ibrahim 👋
 
-<!--
-**jana1010-hub/jana1010-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Second Year Computer Science & Artificial Intelligence Student at Pharos University.
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- I'm a CS & AI student interested in Artificial Intelligence.
+- Currently building my programming and problem-solving skills.
+- Learning and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Currently Learning
+- Python
+- C++
+- Artificial Intelligence Fundamentals
+
+## 🛠️ Skills
+- Python
+- C++
+- Microsoft Office
+
+## 📂 Projects
+
+- Game AI Arena
+- Caesar Cipher
+- Soil Moisture System
+- Digital Clock using Logic Gates
+
+## 🌱 My Goals
+- Improve my programming skills.
+- Build real-world projects.
+- Explore the field of Artificial Intelligence.
+
+---
+
+⭐ Thanks for visiting my profile!
